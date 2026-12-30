@@ -1,0 +1,19 @@
+
+# Python environment
+venv/
+.venv/
+
+# Dataset
+dataset/
+*.csv
+
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Local environment and logs
+.env
+*.log
